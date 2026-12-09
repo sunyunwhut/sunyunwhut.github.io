@@ -6,6 +6,20 @@
   <meta name="description" content="Yun Sun — Lecturer in mathematics at Wuhan University of Technology." />
   <title>Yun Sun | Mathematics</title>
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    #publications > .container { max-width: 960px; }
+    .publication-year { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 28px; padding: 28px 0; border-top: 1px solid rgba(219,229,220,.22); }
+    .publication-year > h3 { margin: 2px 0 0; color: #e9a27f; font: 600 1rem/1.5 var(--sans); }
+    .publication-entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; }
+    .publication-entry h4 { margin: 0 0 6px; font: 400 1.22rem/1.35 var(--serif); }
+    .publication-entry p { margin: 0; color: #b8c7bd; font-size: .86rem; overflow-wrap: anywhere; }
+    .publication-entry .status { display: inline-block; margin-top: 5px; font-size: .66rem; letter-spacing: .07em; text-transform: uppercase; }
+    .publication-entry a { color: #e9a27f; text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 600px) {
+      .publication-year { grid-template-columns: 1fr; gap: 16px; padding: 24px 0; }
+      .publication-entries { gap: 22px; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -85,21 +99,57 @@
     <section id="publications" class="section section-dark">
       <div class="container">
         <div class="section-heading light"><div><p class="eyebrow">04 / Publications</p><h2>Publications</h2></div><p class="section-lede">A current list of Publications</p></div>
-        <div class="pub-list">
-          <article class="publication"><div class="pub-meta"><span>2027</span><span class="status">Journal article</span></div><h3>Entropy extensions within non-autonomous and stationary systems</h3><p>Wen-Chiao Cheng, Ao Peng and Y. Sun · <i>Journal of Mathematical Analysis and Applications</i>, 565(2), 130979, 2027.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2027</span><span class="status">Journal article</span></div><h3>Spectrality of a class of infinite convolutions on ℝⁿ</h3><p>Jia-Long Chen and Y. Sun · <i>Acta Mathematica Scientia</i>, 2027.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2027</span><span class="status">Journal article</span></div><h3>Decomposition structure and substitution sequence complexity of rational rotations in circle maps</h3><p>Y. Ding, J. Peng and Y. Sun · <i>Acta Mathematica Scientia (Chinese Edition)</i>, 2027.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2027</span><span class="status review">Under review</span></div><h3>On pointwise pre-image pressure for free semigroup actions</h3><p>Wen-Chiao Cheng and Y. Sun.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2026</span><span class="status">Journal article</span></div><h3>Intermediate β-shifts with one fixed kneading invariant</h3><p>Y. Sun and Na Yuan · <i>Journal of Difference Equations and Applications</i>, 2026. Published online: 30 November 2026.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2026</span><span class="status">Journal article</span></div><h3>Extended pressure with independent potentials in thermodynamics</h3><p>Y. Sun and W. Cheng · <i>Dynamical Systems</i>, 41(2), 163–176, 2026.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2026</span><span class="status preprint">Preprint</span></div><h3>Subshifts of finite type and parameter density for intermediate −β-transformations</h3><p>Y. Ding and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2611.29611" target="_blank" rel="noreferrer">arXiv:2611.29611</a>, 2026.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2026</span><span class="status preprint">Preprint</span></div><h3>Open dynamical systems in topologically expansive decreasing Lorenz maps</h3><p>Y. Ding, W. Steiner and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2610.03327" target="_blank" rel="noreferrer">arXiv:2610.03327</a>, 2026.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2026</span><span class="status preprint">Preprint</span></div><h3>The coincidence of invariant measures and SFT for negative beta-transformations</h3><p>Y. Huang, L. Liao and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2603.14862" target="_blank" rel="noreferrer">arXiv:2603.14862</a>, 2026.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2025</span><span class="status">Journal article</span></div><h3>Two bifurcation sets of expansive Lorenz maps with a hole at the critical point</h3><p>Y. Sun and B. Li · <i>Qualitative Theory of Dynamical System</i>, 24(23), 17 pp., 2025.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2024</span><span class="status">Journal article</span></div><h3>Topological expansive Lorenz maps with a hole at critical point</h3><p>Y. Sun, B. Li and Y. Ding · <i>Journal of Statistical Physics</i>, 50(191), 20 pp., 2024.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2023</span><span class="status">Journal article</span></div><h3>Fiber denseness of intermediate β-shifts of finite type</h3><p>Y. Sun, B. Li and Y. Ding · <i>Nonlinearity</i>, 36(11), 5973–5997, 2023.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2022</span><span class="status">Journal article</span></div><h3>α-limit sets and Lyapunov function for maps with one topological attractor</h3><p>Y. Ding and Y. Sun · <i>Acta Mathematica Scientia</i>, 42(2), 813–824, 2022.</p></article>
-          <article class="publication"><div class="pub-meta"><span>2021</span><span class="status preprint">Preprint</span></div><h3>Complete invariants and parametrization of expansive Lorenz maps</h3><p>Y. Ding and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2103.16979" target="_blank" rel="noreferrer">arXiv:2103.16979</a>, 2021.</p></article>
+        <div class="publication-years">
+          <section class="publication-year" aria-labelledby="pub-year-2027">
+            <h3 id="pub-year-2027">2027</h3>
+            <ul class="publication-entries">
+              <li class="publication-entry"><h4>Entropy extensions within non-autonomous and stationary systems</h4><p>Wen-Chiao Cheng, Ao Peng and Y. Sun · <i>Journal of Mathematical Analysis and Applications</i>, 565(2), 130979, 2027.</p><span class="status">Journal article</span></li>
+              <li class="publication-entry"><h4>Spectrality of a class of infinite convolutions on ℝⁿ</h4><p>Jia-Long Chen and Y. Sun · <i>Acta Mathematica Scientia</i>, 2027.</p><span class="status">Journal article</span></li>
+              <li class="publication-entry"><h4>Decomposition structure and substitution sequence complexity of rational rotations in circle maps</h4><p>Y. Ding, J. Peng and Y. Sun · <i>Acta Mathematica Scientia (Chinese Edition)</i>, 2027.</p><span class="status">Journal article</span></li>
+              <li class="publication-entry"><h4>On pointwise pre-image pressure for free semigroup actions</h4><p>Wen-Chiao Cheng and Y. Sun.</p><span class="status review">Under review</span></li>
+            </ul>
+          </section>
+          <section class="publication-year" aria-labelledby="pub-year-2026">
+            <h3 id="pub-year-2026">2026</h3>
+            <ul class="publication-entries">
+              <li class="publication-entry"><h4>Coincidences of absolutely continuous invariant probability measures for generalised β-transformations</h4><p>Y. Ding, Shoucong Peng and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2612.07743" target="_blank" rel="noreferrer">arXiv:2612.07743</a>, 2026.</p><span class="status preprint">Preprint</span></li>
+              <li class="publication-entry"><h4>Intermediate β-shifts with one fixed kneading invariant</h4><p>Y. Sun and Na Yuan · <i>Journal of Difference Equations and Applications</i>, 2026. Published online: 30 November 2026.</p><span class="status">Journal article</span></li>
+              <li class="publication-entry"><h4>Extended pressure with independent potentials in thermodynamics</h4><p>Y. Sun and W. Cheng · <i>Dynamical Systems</i>, 41(2), 163–176, 2026.</p><span class="status">Journal article</span></li>
+              <li class="publication-entry"><h4>Subshifts of finite type and parameter density for intermediate −β-transformations</h4><p>Y. Ding and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2611.29611" target="_blank" rel="noreferrer">arXiv:2611.29611</a>, 2026.</p><span class="status preprint">Preprint</span></li>
+              <li class="publication-entry"><h4>Open dynamical systems in topologically expansive decreasing Lorenz maps</h4><p>Y. Ding, W. Steiner and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2610.03327" target="_blank" rel="noreferrer">arXiv:2610.03327</a>, 2026.</p><span class="status preprint">Preprint</span></li>
+              <li class="publication-entry"><h4>The coincidence of invariant measures and SFT for negative beta-transformations</h4><p>Y. Huang, L. Liao and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2603.14862" target="_blank" rel="noreferrer">arXiv:2603.14862</a>, 2026.</p><span class="status preprint">Preprint</span></li>
+            </ul>
+          </section>
+          <section class="publication-year" aria-labelledby="pub-year-2025">
+            <h3 id="pub-year-2025">2025</h3>
+            <ul class="publication-entries">
+              <li class="publication-entry"><h4>Two bifurcation sets of expansive Lorenz maps with a hole at the critical point</h4><p>Y. Sun and B. Li · <i>Qualitative Theory of Dynamical System</i>, 24(23), 17 pp., 2025.</p><span class="status">Journal article</span></li>
+            </ul>
+          </section>
+          <section class="publication-year" aria-labelledby="pub-year-2024">
+            <h3 id="pub-year-2024">2024</h3>
+            <ul class="publication-entries">
+              <li class="publication-entry"><h4>Topological expansive Lorenz maps with a hole at critical point</h4><p>Y. Sun, B. Li and Y. Ding · <i>Journal of Statistical Physics</i>, 50(191), 20 pp., 2024.</p><span class="status">Journal article</span></li>
+            </ul>
+          </section>
+          <section class="publication-year" aria-labelledby="pub-year-2023">
+            <h3 id="pub-year-2023">2023</h3>
+            <ul class="publication-entries">
+              <li class="publication-entry"><h4>Fiber denseness of intermediate β-shifts of finite type</h4><p>Y. Sun, B. Li and Y. Ding · <i>Nonlinearity</i>, 36(11), 5973–5997, 2023.</p><span class="status">Journal article</span></li>
+            </ul>
+          </section>
+          <section class="publication-year" aria-labelledby="pub-year-2022">
+            <h3 id="pub-year-2022">2022</h3>
+            <ul class="publication-entries">
+              <li class="publication-entry"><h4>α-limit sets and Lyapunov function for maps with one topological attractor</h4><p>Y. Ding and Y. Sun · <i>Acta Mathematica Scientia</i>, 42(2), 813–824, 2022.</p><span class="status">Journal article</span></li>
+            </ul>
+          </section>
+          <section class="publication-year" aria-labelledby="pub-year-2021">
+            <h3 id="pub-year-2021">2021</h3>
+            <ul class="publication-entries">
+              <li class="publication-entry"><h4>Complete invariants and parametrization of expansive Lorenz maps</h4><p>Y. Ding and Y. Sun · <i>arXiv preprint</i> <a href="https://arxiv.org/abs/2103.16979" target="_blank" rel="noreferrer">arXiv:2103.16979</a>, 2021.</p><span class="status preprint">Preprint</span></li>
+            </ul>
+          </section>
         </div>
       </div>
     </section>
